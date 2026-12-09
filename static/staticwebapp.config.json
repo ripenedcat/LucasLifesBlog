@@ -7,16 +7,6 @@
       "statusCode": 301
     },
     {
-      "route": "/en/",
-      "redirect": "/",
-      "statusCode": 301
-    },
-    {
-      "route": "/en",
-      "redirect": "/",
-      "statusCode": 301
-    },
-    {
       "route": "/search/index.json",
       "headers": {
         "X-Robots-Tag": "noindex"

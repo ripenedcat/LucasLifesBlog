@@ -1,0 +1,13 @@
+{{- $description := .Site.Params.description | default .Site.Params.sidebar.subtitle -}}
+
+{{- if .Description -}}
+    {{- $description = .Description -}}
+{{- else if .IsPage -}}
+    {{- $summary := .Summary | replaceRE `<br\s*/?>` " " | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+    {{- if $summary -}}
+        {{- $description = $summary -}}
+    {{- end -}}
+{{- end -}}
+
+{{- $description = $description | replaceRE `<br\s*/?>` " " | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 160 | htmlUnescape -}}
+{{- return $description -}}

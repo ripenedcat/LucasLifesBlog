@@ -26,7 +26,7 @@ We strongly advise you to read the terms and conditions and privacy policies of 
 
 ## Advertising and Third-Party Services
 
-Some pages on this Service may contain advertisements, scripts, or embedded content provided by third-party advertising networks, including Monetag. Third-party advertising services may collect, process, or use information related to your visit, device, browser, or ad interactions in accordance with their own terms and privacy policies.
+Some pages on this Service may contain advertisements, scripts, or embedded content provided by third-party advertising networks. Third-party advertising services may collect, process, or use information related to your visit, device, browser, or ad interactions in accordance with their own terms and privacy policies.
 
 We do not control the content, display, data handling practices, or availability of third-party advertising services. Any interaction between you and third-party advertisements or external services is governed by the respective third party's terms and policies. Lucas's Blog shall not be held liable for any loss, damage, misleading content, or privacy-related issues arising from third-party advertisements, external websites, or services.
 

@@ -18,7 +18,7 @@ Like any other website, Lucas's Blog uses "cookies". These cookies are used to s
 
 ## Third-Party Advertising Services
 
-Some pages on Lucas's Blog may display advertisements served by third-party advertising networks, including Monetag. These third-party advertising services may use cookies, web beacons, scripts, pixel tags, or similar technologies to deliver ads, measure ad performance, prevent fraud, and improve advertising-related services based on your browsing behavior, device information, browser information, IP address, page visit history, or approximate location data.
+Some pages on Lucas's Blog may display advertisements served by third-party advertising networks. These third-party advertising services may use cookies, web beacons, scripts, pixel tags, or similar technologies to deliver ads, measure ad performance, prevent fraud, and improve advertising-related services based on your browsing behavior, device information, browser information, IP address, page visit history, or approximate location data.
 
 We do not directly provide personally identifiable information to our third-party advertising partners, but they may collect and process relevant data in accordance with their own privacy policies. You can restrict or disable cookies through your browser settings and consult the respective advertising service provider's privacy policy to learn about their data handling practices and available opt-out options.
 
@@ -32,7 +32,6 @@ Some of advertisers on our site may use cookies and web beacons. Our advertising
 
 *   **Google**
     <https://policies.google.com/technologies/ads>
-*   **Monetag**
 
 ## Third Party Privacy Policies
 

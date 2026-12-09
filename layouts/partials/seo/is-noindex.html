@@ -1,0 +1,9 @@
+{{- $noindex := false -}}
+{{- if .Params.noindex -}}
+    {{- $noindex = true -}}
+{{- else if in (slice "taxonomy" "term" "section" "404") .Kind -}}
+    {{- $noindex = true -}}
+{{- else if in (slice "search" "archives") .Layout -}}
+    {{- $noindex = true -}}
+{{- end -}}
+{{- return $noindex -}}

@@ -1,5 +1,6 @@
 ---
 title: 技术链接
+noindex: true
 links:
   - title: GitHub
     description: GitHub is the world's largest software development platform.

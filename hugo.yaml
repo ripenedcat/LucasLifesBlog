@@ -11,21 +11,27 @@ DefaultContentLanguage: en
 
 # Set hasCJKLanguage to true if DefaultContentLanguage is in [zh-cn ja ko]
 # This will make .Summary and .WordCount behave correctly for CJK languages.
-hasCJKLanguage: false
+hasCJKLanguage: true
+ignoreFiles:
+    - '\.bak$'
 
 languages:
     en:
+        languageCode: en
         languageName: English
         title: Lucas's Blog
         weight: 1
         params:
+            description: "Lucas's technical blog covering Microsoft Azure cloud engineering, Hugo web development, troubleshooting guides, and practical tech notes."
             sidebar:
                 subtitle: Wisdom in Bits,<br>Stories in Moments.
     zh-cn:
+        languageCode: zh-cn
         languageName: 中文
         title: Lucas的博客
         weight: 2
         params:
+            description: "Lucas 的技术博客，分享 Microsoft Azure 云服务排错指南、Hugo 建站实践与实用技术笔记。"
             sidebar:
                 subtitle: 知识分享与微小叙事。
     
@@ -63,7 +69,7 @@ params:
 
     sidebar:
         #emoji: 🍥
-        subtitle: Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+        subtitle: Wisdom in Bits,<br>Stories in Moments.
         avatar:
             enabled: true
             local: true

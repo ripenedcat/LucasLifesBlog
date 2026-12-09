@@ -7,8 +7,8 @@
         {{ end }}
         {{ now.Format "2006" }} {{ default .Site.Title .Site.Copyright }}
         <br>
-        <a href="{{ "privacy" | relLangURL }}">{{ T "footer.privacy" | default "Privacy Policy" }}</a> |
-        <a href="{{ "terms" | relLangURL }}">{{ T "footer.terms" | default "Terms of Service" }}</a>
+        <a href="{{ "privacy/" | relLangURL }}">{{ T "footer.privacy" | default "Privacy Policy" }}</a> |
+        <a href="{{ "terms/" | relLangURL }}">{{ T "footer.terms" | default "Terms of Service" }}</a>
     </section>
     
     <section class="powerby">

@@ -3,10 +3,6 @@ title: About
 date: '2025-04-15'
 image: "cover.jpg"
 author: "Lucas Huang"
-aliases:
-  - about-us
-  - about-hugo
-  - contact
 license: CC BY-NC-ND
 menu:
     main: 

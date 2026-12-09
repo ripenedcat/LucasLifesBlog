@@ -2,6 +2,7 @@
 title: "Search"
 slug: "search"
 layout: "search"
+noindex: true
 outputs:
     - html
     - json

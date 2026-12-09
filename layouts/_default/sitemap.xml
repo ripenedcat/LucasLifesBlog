@@ -1,0 +1,42 @@
+{{ printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {{- range .Data.Pages -}}
+    {{- if and .Permalink (not (partial "seo/is-noindex.html" .)) -}}
+  <url>
+    <loc>{{ .Permalink }}</loc>
+    {{- if not .Lastmod.IsZero }}
+    <lastmod>{{ safeHTML ( .Lastmod.Format "2006-01-02T15:04:05-07:00" ) }}</lastmod>
+    {{- end }}
+    {{- if .IsTranslated -}}
+      {{- $indexableTranslations := slice -}}
+      {{- range .AllTranslations -}}
+        {{- if and .Permalink (not (partial "seo/is-noindex.html" .)) -}}
+          {{- $indexableTranslations = $indexableTranslations | append . -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if gt (len $indexableTranslations) 1 -}}
+        {{- $defaultHref := "" -}}
+        {{- range $indexableTranslations }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="{{ .Language.LanguageCode | default .Language.Lang }}"
+                href="{{ .Permalink }}"
+                />
+          {{- if eq .Language.Lang site.Sites.Default.Language.Lang -}}
+            {{- $defaultHref = .Permalink -}}
+          {{- end -}}
+        {{- end -}}
+        {{- with $defaultHref }}
+    <xhtml:link
+                rel="alternate"
+                hreflang="x-default"
+                href="{{ . }}"
+                />
+        {{- end -}}
+      {{- end -}}
+    {{- end }}
+  </url>
+    {{- end -}}
+  {{- end }}
+</urlset>
